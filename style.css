@@ -1,0 +1,126 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('./img5.jpg');
+  background-size: cover;
+  background-position: center;
+   background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+  .form-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}  
+
+
+ .form-box {
+  background: rgba(255, 255, 255, 0.95); 
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  width:100%;
+  max-width: 600px;
+  text-align: center;
+} 
+
+
+
+/* .form-box h1 {
+  margin-bottom: 10px;
+  color: #222;
+} 
+
+.form-box h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #555;
+} */
+
+/* .form-box input,
+.form-box select,
+.form-box textarea,
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* .radio-group, .checkbox-group {
+  text-align: left;
+  margin: 15px 0;
+}
+
+.radio-group label,
+.checkbox-group label {
+  margin-right: 15px;
+  display: inline-block;
+  font-size: 14px;
+} */
+
+/* .form-box textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.Button .form-row {
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+  margin: 15px 0;
+}
+
+.form-row label {
+  width: 60%;
+  font-weight: bold;
+} */ 
+
+/* .radio-group {
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start;
+  gap: 6px;
+  width: 35%;  
+}
+
+.radio-group label {
+  display: block;
+  padding: 10px;
+  border: none;
+  margin-top: 15px;
+  border-radius: 6px;
+  align-items: center; 
+  background-color: white;
+  gap: 6px; 
+} */
+
+.form-box button {
+  background: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #0056b3;
+}

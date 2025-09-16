@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SURVEY FORM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container"> 
+    <h1 style="text-align: center;">SURVEY FORM</h1>
+    <div class="form-box">
+      <h2>Let us know how we can improve</h2>
+      <form>
+        <table style="width: 100%; border-spacing: 10px; color: black;">
+          <tr>
+            <td style="text-align: right;"><label for="name">Name:</label></td>
+            <td><input type="text" id="name" name="Name" placeholder="Enter your name" required style="float: left;"></td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="Email" placeholder="Enter your email" required style="float: left;"></td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="age">Age:</label></td>
+            <td style="float: left;"><input type="number" id="age" name="Age" placeholder="Age" required ></td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="file">Upload File:</label></td>
+            <td  style="float: left;"><input type="file" id="file" name="File"></td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="role">Which option best describes your Current Role?</label></td>
+            <td style="float: left;">
+              <select id="role" name="role">
+                <option>Student</option>
+                <option>Full Time Job</option>
+                <option>Full Time Learner</option>
+                <option>Prefer not to say</option>
+                <option>Other</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label>How likely is that you would recommend this program to a
+                friend?</label></td>
+            <!-- <div class="radio-group"> -->
+            <td style="float: left;">
+              <input type="radio" name="recommend" value="Definitely">Definitely<br>
+              <input style="float: left;" type="radio" name="recommend" value="Maybe"> Maybe<br>
+              <input type="radio" name="recommend" value=" Not sure"> Not sure
+            </td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="like">What do you like most here:</label></td>
+            <td style="float: left;">
+              <select id="like" name="like">
+                <option>Select an option</option>
+                <option>Challenges</option>
+                <option>Projects</option>
+                <option>Community</option>
+                <option>Open Source</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label>Things that should be improved in the future<br>(check all that
+                apply)</label></td>
+            <td style="float: left;">
+              <label><input type="checkbox" name="improve" value="Front-end"> Front-end Projects</label><br>
+              <label><input type="checkbox" name="improve" value="Back-end"> Back-end Projects</label><br>
+              <label><input type="checkbox" name="improve" value="Data Visualization"> Data Visualization</label>
+            </td>
+          </tr>
+          <tr>
+            <td style="text-align: right;"><label for="comments">Comments or Suggestions:</label></td>
+            <td style="float: left;"><textarea id="comments" name="comments" placeholder="Enter your comment here..."></textarea></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align: center;">
+              <button type="submit" class="submit-btn">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>
